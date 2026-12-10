@@ -14,3 +14,4 @@ public with sharing class Techzy {
     }
 
 }
+//sample apec class cretaed by karishma
