@@ -7,4 +7,4 @@ public with sharing class karishmal {
 
 //we are covering git commands like log,stash,merge,cherry-pick.
 
-//performing other commands.
+//techzy consulting services.
