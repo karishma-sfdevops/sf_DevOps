@@ -1,13 +1,5 @@
 now we are performing cherrypick operation
 //Techzy consulting services.
-//salesforce devops candidates:
 
-//v2 cherry-pick
 
-//v3 cherry-pick
-
-//v4 cherry-pick
-
-//v5 cherry-pick
-
-//v6 cherry-pick
+//rebase operation-3. 
