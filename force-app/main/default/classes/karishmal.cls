@@ -6,3 +6,5 @@ public with sharing class karishmal {
 //file created by karishmal 2.0 
 
 //we are covering git commands like log,stash,merge,cherry-pick.
+
+//performing other commands.
