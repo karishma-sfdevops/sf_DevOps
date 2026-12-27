@@ -7,4 +7,4 @@ public with sharing class karishmal {
 
 //we are covering git commands like log,stash,merge,cherry-pick.
 
-//techzy consulting services.
+//salesforce devops training on git operation .
